@@ -174,6 +174,22 @@ lashBrow: {
         "Restore for dehydration, loss of plumpness and early visible signs of ageing.",
       ],
         },
+      {
+      name: "Million Dollar Glow Superfacial",
+      time: "45 mins",
+      price: "£55",
+      description: `
+        A brightening facial for dull, tired-looking skin, leaving your complexion looking fresher and more radiant.
+    `
+        },
+    {
+      name: "Million Dollar Hydrate Superfacial",
+      time: "45 mins",
+      price: "£55",
+      description: `
+        	A moisture-focused facial for dry, tight-feeling skin, leaving it feeling softer and looking plumper.
+    `
+        },
     {
       name: "Million Dollar Dermaplaning",
       time: "45 mins",
