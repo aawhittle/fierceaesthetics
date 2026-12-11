@@ -83,7 +83,6 @@ export default function TreatmentsPage() {
         >
           Lash & Brow
         </button>
-
       </div>
 
       {/* TITLE */}
