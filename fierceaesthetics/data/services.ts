@@ -145,7 +145,8 @@ lashBrow: {
   millionDollar: {
   sectionTitle: "Million Dollar Treatments",
   intro: [
-    "Results-driven facial and body treatments using the professional Million Dollar range."
+    "Results-driven facial and body treatments using the professional Million Dollar range.",
+    "Unsure which facial to choose? Emma will assess your skin and talk through your goals at your consultation so you can choose the treatment that best suits you."
   ],
   items: [
     {
