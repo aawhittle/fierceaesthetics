@@ -5,7 +5,7 @@ import { services } from "@/data/services"
 
 export default function TreatmentsPage() {
 
-  const [active, setActive] = useState<"body" | "brows" | "facial">("body")
+  const [active, setActive] = useState<"body" | "brows" | "facial">("facial")
 
   const serviceMap = {
     body: "bodyContouring",
