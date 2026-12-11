@@ -91,6 +91,18 @@ export default function TreatmentsPage() {
         {data.sectionTitle}
       </h2>
 
+      {/* INTRO */}
+
+      {data.intro && (
+        <div className="text-neutral-600 space-y-3 -mt-6" style={{ lineHeight: '1.7' }}>
+          {data.intro.map((p: string, idx: number) => (
+            <p key={idx} className="whitespace-pre-line">
+              {p.trim().split("\n").map((line) => line.trim()).join("\n")}
+            </p>
+          ))}
+        </div>
+      )}
+
       {/* TREATMENTS */}
 
 <div className="space-y-8">
