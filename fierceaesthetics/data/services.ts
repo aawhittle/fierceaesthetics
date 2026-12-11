@@ -149,6 +149,31 @@ lashBrow: {
     "Unsure which facial to choose? Emma will assess your skin and talk through your goals at your consultation so you can choose the treatment that best suits you."
   ],
   items: [
+     {
+      name: "Million Dollar Bio-Cell XO+ Facial",
+      time: "45 mins",
+      price: "£99",
+      description: `
+        An advanced microneedling facial for skin that’s lost a little firmness or plumpness, or where fine lines and uneven texture are starting to show.
+
+        Traditional microneedling creates controlled micro-injuries that stimulate the skin’s natural repair response and support collagen remodelling. The treatment is paired with the professional Bio-Cell XO+ serum, which contains a plant-derived exosome complex, vegan PDRN, botanical stem cell lysate and hyaluronic acid.
+
+        The facial is designed to improve the appearance of fine lines and uneven texture, with a focus on smoother, firmer-looking skin and a more hydrated, plump appearance.
+    `
+        },
+        {
+      name: "Million Dollar Bio-Cell Trinity+ Facial",
+      time: "45 mins",
+      price: "£99",
+      description: `
+        A personalised four-stage facial for skin that’s looking dull, feeling dehydrated or showing uneven tone or texture. Trinity+ uses DermaChannel™ spicules to create tiny channels at the skin’s surface without a traditional microneedling pen or roller. The treatment pairs plant-derived exosomes and vegan PDRN with a targeted ampoule selected for your skin.
+    `,
+      bullets: [
+        "Balance for skin prone to redness, blemishes or sensitivity.",
+        "Illuminate for dullness, uneven tone and the appearance of pigmentation.",
+        "Restore for dehydration, loss of plumpness and early visible signs of ageing.",
+      ],
+        },
     {
       name: "Million Dollar Dermaplaning",
       time: "45 mins",

@@ -135,6 +135,14 @@ export default function TreatmentsPage() {
       <p className="mt-4 text-neutral-600 whitespace-pre-line" style={{ lineHeight: '1.7' }}>
         {treatment.description}
       </p>
+
+      {"bullets" in treatment && treatment.bullets && (
+        <ul className="mt-4 list-disc pl-5 space-y-1 text-neutral-600" style={{ lineHeight: '1.7' }}>
+          {treatment.bullets.map((b: string) => (
+            <li key={b}>{b}</li>
+          ))}
+        </ul>
+      )}
     </div>
   ))}
 </div>
