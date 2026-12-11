@@ -34,6 +34,23 @@ export default function TreatmentsPage() {
       <div className="flex gap-3 flex-wrap">
 
         <button
+          onClick={() => setActive("facial")}
+          className={`px-5 py-2 rounded-full border ${
+            active === "facial"
+              ? "text-white"
+              : "text-neutral-600"
+          }`}
+          style={{
+            backgroundColor:
+              active === "facial"
+                ? "rgb(var(--gold))"
+                : "transparent"
+          }}
+        >
+          Million Dollar
+        </button>
+
+        <button
           onClick={() => setActive("body")}
           className={`px-5 py-2 rounded-full border ${
             active === "body"
@@ -65,23 +82,6 @@ export default function TreatmentsPage() {
           }}
         >
           Lash & Brow
-        </button>
-
-        <button
-          onClick={() => setActive("facial")}
-          className={`px-5 py-2 rounded-full border ${
-            active === "facial"
-              ? "text-white"
-              : "text-neutral-600"
-          }`}
-          style={{
-            backgroundColor:
-              active === "facial"
-                ? "rgb(var(--gold))"
-                : "transparent"
-          }}
-        >
-          Million Dollar
         </button>
 
       </div>
